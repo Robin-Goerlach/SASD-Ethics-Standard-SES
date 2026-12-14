@@ -26,7 +26,7 @@ These short descriptions are starting hypotheses for philosophical research, not
 | SES-P01 | Intended purpose and chosen means both matter. | Can a beneficial intention justify a harmful means, or can refusing a harmful means worsen an emergency? |
 | SES-P02 | Reasonably foreseeable misuse deserves consideration before release. | What obligations remain for general-purpose tools with lawful uses? |
 | SES-P03 | Responsibility grows with causal contribution, knowledge and meaningful control. | Can severe harm demand action even where SASD has little control? |
-| SES-P04 | Serious or irreversible uncertainty may justify deferring action. | When does delay itself create greater danger? |
+| SES-P04 | Uncertainty about serious or irreversible harm may justify deferring action. | When does delay itself create greater danger? |
 | SES-P05 | A genuine red line cannot be outweighed by convenience or profit. | How narrowly must it be defined to avoid contradictions in emergencies? |
 | SES-P06 | Responsibility includes credible reports and reasonable corrective action after release. | What can a small project realistically promise, and how should retirement be handled? |
 
