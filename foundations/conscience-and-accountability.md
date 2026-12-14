@@ -71,3 +71,7 @@ Cases are fictional and no verdict is presumed. Record who decides, who is affec
 ## 8. Discussion gate
 
 Should personal conscience permit a person to decline their own participation without automatically imposing a prohibition on others? What happens when objections are grounded in a conflict with equal treatment or duties to others? What is the minimum practical independent review route for SASD? Should the standard explicitly state that its own omissions can require reassessment? Record decisions and dissent in EDRs before adopting requirements. Next: WP07, intention, means and consequences.
+
+## Follow-up
+
+[Working paper 07](intention-means-consequences.md) explores intention, means and consequences (SES-P34–P39).

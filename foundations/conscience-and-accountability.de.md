@@ -71,3 +71,7 @@ Die Fälle sind fiktiv, keine Entscheidung wird vorgegeben. Zuständigkeit, Betr
 ## 8. Vor der Entscheidung zu diskutieren
 
 Soll das persönliche Gewissen einem Menschen erlauben, die eigene Mitwirkung abzulehnen, ohne daraus automatisch ein Verbot für andere abzuleiten? Wie gehen wir mit Einwänden um, die mit Gleichbehandlung oder Pflichten gegenüber anderen kollidieren? Welcher unabhängige Prüfweg ist für SASD als Mindestmaß praktikabel? Soll der Standard ausdrücklich festhalten, dass seine eigenen Lücken eine Neubewertung verlangen können? Entscheidungen und Dissens vor Verabschiedung von Anforderungen in EDRs dokumentieren. Nächstes Thema: WP07, Absicht, Mittel und Folgen.
+
+## Vertiefung
+
+[Arbeitspapier 07](intention-means-consequences.de.md) untersucht Absicht, Mittel und Folgen (SES-P34–P39).

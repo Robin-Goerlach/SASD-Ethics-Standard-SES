@@ -24,6 +24,9 @@ Status: preliminary M2 screening, 2026-12-14. The following primary-source pages
 | REF-16 | [Stanford Encyclopedia of Philosophy: Dignity](https://plato.stanford.edu/archives/spr2023/entries/dignity/), Spring 2023 | Archived HTML consulted 2026-12-14; introduction, §§1, 1.2.2. Secondary source. |
 | REF-17 | [SEP: Conscience](https://plato.stanford.edu/entries/conscience/), revision 2024-10-01 | Direct HTML consulted 2026-12-14; §§1–6, pluralism, self-assessment, moral integrity and freedom of conscience. Secondary source. |
 | REF-18 | [SEP: Collective Responsibility](https://plato.stanford.edu/entries/collective-responsibility/), revision 2022-12-19 | Direct HTML consulted 2026-12-14; introduction, §§1, 3–4, group agency, individual responsibility and remedy. Secondary source. |
+| REF-19 | [SEP: Doctrine of Double Effect](https://plato.stanford.edu/entries/double-effect/) | HTML consulted 2026-12-14, §§1, 3–4; intended means, side effects, proportionality and criticism. Secondary source. |
+| REF-20 | [SEP: Consequentialism](https://plato.stanford.edu/entries/consequentialism/) | HTML consulted 2026-12-14, §5; actual and expected consequences. Secondary source. |
+| REF-21 | Thomas Aquinas, [Summa Theologiae II–II, q.64, a.7](https://www.newadvent.org/summa/3064.htm#article7) | Historical primary work, English translation on New Advent consulted 2026-12-14; no Latin comparison. Context-specific theological argument, not an adopted policy. |
 
 ## Review progress (2026-12-14)
 
@@ -36,6 +39,8 @@ Status: preliminary M2 screening, 2026-12-14. The following primary-source pages
 - REF-14–REF-16: [Working paper 05](../foundations/human-dignity-and-life.md). No legal opinion or primary philosophical text analysis.
 
 - REF-17–REF-18: [Working paper 06](../foundations/conscience-and-accountability.md); REF-01 official HTML rechecked, REF-09 Art. 18 indexed official text consulted (direct access failed). No exhaustive philosophical or legal review.
+
+- REF-19–REF-21: [Working paper 07](../foundations/intention-means-consequences.md), including first targeted historical primary-text reading in translation; broader primary literature remains open.
 
 ## First comparison questions
 
