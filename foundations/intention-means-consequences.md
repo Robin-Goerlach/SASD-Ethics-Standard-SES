@@ -81,3 +81,7 @@ No verdict is predetermined. Record alternatives, affected parties, plausible ca
 ## 7. Discussion gate
 
 Do we accept purpose, means and consequences as separately necessary perspectives? Which harms cannot be deliberately used as a means under our candidate boundaries? How do we recognize a foreseeable but unintended side effect without using the category to excuse avoidable harm? What is the minimum credible comparison with alternatives? Record human decisions and dissent in EDRs; clarify how P34–P39 relate to earlier propositions. The next paper, WP08, will explore self-determination, freedom and manipulation.
+
+## Follow-up
+
+[Working paper 08](autonomy-and-manipulation.md) examines practical autonomy and manipulation (SES-P40–P45).

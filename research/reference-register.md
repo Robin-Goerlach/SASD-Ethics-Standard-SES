@@ -27,6 +27,11 @@ Status: preliminary M2 screening, 2026-12-14. The following primary-source pages
 | REF-19 | [SEP: Doctrine of Double Effect](https://plato.stanford.edu/entries/double-effect/) | HTML consulted 2026-12-14, §§1, 3–4; intended means, side effects, proportionality and criticism. Secondary source. |
 | REF-20 | [SEP: Consequentialism](https://plato.stanford.edu/entries/consequentialism/) | HTML consulted 2026-12-14, §5; actual and expected consequences. Secondary source. |
 | REF-21 | Thomas Aquinas, [Summa Theologiae II–II, q.64, a.7](https://www.newadvent.org/summa/3064.htm#article7) | Historical primary work, English translation on New Advent consulted 2026-12-14; no Latin comparison. Context-specific theological argument, not an adopted policy. |
+| REF-22 | [SEP: Personal Autonomy](https://plato.stanford.edu/entries/personal-autonomy/) | HTML consulted 2026-12-14; competing accounts of self-government. Secondary source. |
+| REF-23 | [SEP: The Ethics of Manipulation](https://plato.stanford.edu/entries/ethics-manipulation/) | HTML consulted 2026-12-14; disputed definitions and moral relevance. Secondary source. |
+| REF-24 | [OECD: Dark commercial patterns](https://www.oecd.org/en/publications/dark-commercial-patterns_44f5e846-en.html), 2022-10-26, DOI 10.1787/44f5e846-en | Official abstract consulted 2026-12-14; full report review pending. |
+| REF-25 | [EU Regulation 2022/2065 (DSA)](https://eur-lex.europa.eu/eli/reg/2022/2065), Art. 25, recital 67 | Indexed official excerpts consulted 2026-12-14; direct article retrieval failed; applicability and exclusions require separate legal analysis. |
+| REF-26 | [EU Regulation 2016/679 (GDPR)](https://eur-lex.europa.eu/eli/reg/2016/679), Arts. 7, 20 | Indexed official excerpts consulted 2026-12-14; consent and conditional portability, not universal export rights. |
 
 ## Review progress (2026-12-14)
 
@@ -41,6 +46,8 @@ Status: preliminary M2 screening, 2026-12-14. The following primary-source pages
 - REF-17–REF-18: [Working paper 06](../foundations/conscience-and-accountability.md); REF-01 official HTML rechecked, REF-09 Art. 18 indexed official text consulted (direct access failed). No exhaustive philosophical or legal review.
 
 - REF-19–REF-21: [Working paper 07](../foundations/intention-means-consequences.md), including first targeted historical primary-text reading in translation; broader primary literature remains open.
+
+- REF-22–REF-26 and REF-06: [Working paper 08](../foundations/autonomy-and-manipulation.md). W3C §§2.2, 2.4–2.5 rechecked; detailed OECD report and legal applicability review pending.
 
 ## First comparison questions
 

@@ -27,6 +27,11 @@ Status: vorläufige M2-Sichtung, 14.12.2026. Die folgenden Primärquellenseiten 
 | REF-19 | [SEP: Doctrine of Double Effect](https://plato.stanford.edu/entries/double-effect/) | HTML am 14.12.2026 eingesehen, §§1, 3–4; beabsichtigte Mittel, Nebenwirkungen, Verhältnismäßigkeit und Kritik. Sekundärquelle. |
 | REF-20 | [SEP: Consequentialism](https://plato.stanford.edu/entries/consequentialism/) | HTML am 14.12.2026 eingesehen, §5; tatsächliche und erwartete Folgen. Sekundärquelle. |
 | REF-21 | Thomas von Aquin, [Summa Theologiae II–II, q.64, a.7](https://www.newadvent.org/summa/3064.htm#article7) | Historischer Primärtext, englische Übersetzung bei New Advent am 14.12.2026 eingesehen; kein Lateinvergleich. Kontextspezifisches theologisches Argument, keine übernommene Regelung. |
+| REF-22 | [SEP: Personal Autonomy](https://plato.stanford.edu/entries/personal-autonomy/) | HTML am 14.12.2026 eingesehen; konkurrierende Auffassungen von Selbstbestimmung. Sekundärquelle. |
+| REF-23 | [SEP: The Ethics of Manipulation](https://plato.stanford.edu/entries/ethics-manipulation/) | HTML am 14.12.2026 eingesehen; umstrittene Definitionen und moralische Relevanz. Sekundärquelle. |
+| REF-24 | [OECD: Dark commercial patterns](https://www.oecd.org/en/publications/dark-commercial-patterns_44f5e846-en.html), 26.10.2022, DOI 10.1787/44f5e846-en | Offizielle Zusammenfassung am 14.12.2026 eingesehen; Vollbericht noch nicht ausgewertet. |
+| REF-25 | [EU-Verordnung 2022/2065 (DSA)](https://eur-lex.europa.eu/eli/reg/2022/2065), Art. 25, Erwägungsgrund 67 | Indexierte offizielle Auszüge am 14.12.2026 herangezogen; direkter Artikelabruf scheiterte; Anwendbarkeit und Ausnahmen bedürfen gesonderter Rechtsprüfung. |
+| REF-26 | [EU-Verordnung 2016/679 (DSGVO)](https://eur-lex.europa.eu/eli/reg/2016/679), Art. 7, 20 | Indexierte offizielle Auszüge am 14.12.2026 herangezogen; Einwilligung und bedingte Portabilität, kein universelles Exportrecht. |
 
 ## Untersuchungsfortschritt (14.12.2026)
 
@@ -41,6 +46,8 @@ Status: vorläufige M2-Sichtung, 14.12.2026. Die folgenden Primärquellenseiten 
 - REF-17–REF-18: [Arbeitspapier 06](../foundations/conscience-and-accountability.de.md); REF-01 offizielles HTML erneut geprüft, REF-09 Art. 18 offizieller indexierter Text herangezogen (direkter Zugriff fehlgeschlagen). Keine erschöpfende philosophische oder rechtliche Untersuchung.
 
 - REF-19–REF-21: [Arbeitspapier 07](../foundations/intention-means-consequences.de.md), einschließlich erster gezielter historischer Primärtextlektüre in Übersetzung; breitere Primärliteratur bleibt offen.
+
+- REF-22–REF-26 und REF-06: [Arbeitspapier 08](../foundations/autonomy-and-manipulation.de.md). W3C §§2.2, 2.4–2.5 erneut geprüft; Detailanalyse des OECD-Berichts und rechtliche Anwendbarkeit offen.
 
 ## Erste Vergleichsfragen
 

@@ -218,6 +218,7 @@ See [LICENSE](LICENSE) for the repository's existing license. The license of thi
 - [Working paper 05: Human dignity and the protection of life](foundations/human-dignity-and-life.md)
 - [Working paper 06: Personal conscience and institutional responsibility](foundations/conscience-and-accountability.md)
 - [Working paper 07: Intention, means and consequences](foundations/intention-means-consequences.md)
+- [Working paper 08: Self-determination, freedom and manipulation](foundations/autonomy-and-manipulation.md)
 - [Comparative review: ACM and IEEE/ACM professional codes](research/comparative-analysis/professional-codes.md)
 - [Comparative review: GI Ethical Guidelines](research/comparative-analysis/gi-2018.md)
 - [Ethical Decision Record template](templates/ethical-decision-record.md)
