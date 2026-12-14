@@ -204,3 +204,19 @@ Siehe [LICENSE](LICENSE) für die bestehende Lizenz des Repositorys. Für Refere
 ---
 
 **Der Zweck des SES besteht nicht darin, uns selbst für ethisch zu erklären, sondern einen Rahmen zu schaffen, anhand dessen wir bereit sind, unser eigenes Handeln zu prüfen, zu hinterfragen und messen zu lassen.**
+
+## Arbeitsdokumente (Vorentwurf)
+
+- [Entwicklungsverfahren](governance/standard-development.de.md)
+- [Anforderungen an SES selbst](governance/standard-requirements.de.md)
+- [Forschungsagenda](research/research-agenda.de.md)
+- [Erstes Quellenregister](research/reference-register.de.md)
+- [Arbeitspapier 01: Verantwortung und Grenzen](foundations/responsibility-and-boundaries.de.md)
+- [Arbeitspapier 02: Die Pflicht, sich Wissen anzueignen](foundations/knowledge-and-responsibility.de.md)
+- [Arbeitspapier 03: Wem gegenüber tragen wir Verantwortung?](foundations/affected-parties.de.md)
+- [Arbeitspapier 04: Ethische Grenzen und Pflichtenkonflikte](foundations/ethical-boundaries.de.md)
+- [Vergleichende Analyse: ACM- und IEEE/ACM-Berufskodizes](research/comparative-analysis/professional-codes.de.md)
+- [Vergleichende Analyse: Ethische Leitlinien der GI](research/comparative-analysis/gi-2018.de.md)
+- [Vorlage für ethische Entscheidungsprotokolle](templates/ethical-decision-record.de.md)
+
+Alle Dokumente sind Vorschläge oder Forschungsunterlagen; keine Verabschiedung wird unterstellt. Die Zusammenführung der Arbeitsdokumente in main sichert den Forschungsstand; sie verabschiedet weder den SES noch gibt sie ein Projekt frei.
