@@ -72,3 +72,7 @@ Gegenargumente, glaubhafte Nachweise, Perspektiven Betroffener und verbleibende 
 Diskutieren, ob gleiche Würde und Lebensschutz grundlegende Selbstverpflichtungen sein sollen; ethischen Respekt von einer Verpflichtung zur Annahme jeder Forderung oder Überzeugung unterscheiden; präzisieren, wann vorsätzlich erniedrigende Behandlung oder gezielte schwere Schädigung ein eindeutiges Verbot begründen; Kriterien für Restrisiken und Konflikte zwischen Schutz und Selbstbestimmung klären. Umstrittene bioethische Fragen nicht stillschweigend entscheiden oder den Geltungsbereich fachbezogener Quellen unbegründet ausweiten.
 
 Nächstes Arbeitspapier: SES-Q05, persönliches Gewissen und institutionelle Verantwortung. Jede Verabschiedung einer These erfordert ein ausdrückliches menschliches EDR.
+
+## Vertiefung
+
+[Arbeitspapier 06](conscience-and-accountability.de.md) untersucht persönliches Gewissen, organisatorische Verantwortung und Widerspruch einschließlich SES-P28–P33.

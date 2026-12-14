@@ -35,6 +35,8 @@ A decision on a proposal is not sufficient to make an entire draft binding. Mark
 
 Disclose conflicts of interest, especially where the reviewer is also the project author. For serious, irreversible or uncertain risks, seek suitably qualified independent input; if unavailable, record this and do not assume approval. AI may research and critique but cannot approve or act as an independent human reviewer. Criticism is welcome without requiring agreement with SASD's worldview.
 
+The proposed ethical basis and unresolved questions about conscientious objections, alternative review and the limits of AI-assisted review are explored in [Working paper 06](../foundations/conscience-and-accountability.md). The working paper does not itself establish a reporting channel or an adopted policy.
+
 ## 5. Changes, concerns and accountability
 
 Use issues for unresolved questions and pull requests for proposed text. Record substantive changes with rationale, evidence, dissent and impact on previously assessed projects. Review on material changes or credible evidence of harm; establish a periodic review interval before adoption. Define a confidential reporting route and response responsibility before SES 1.0; do not publish personal records, confidential details or exploit instructions. No claim of certification or compliance without a specific version, scope and supporting evidence.

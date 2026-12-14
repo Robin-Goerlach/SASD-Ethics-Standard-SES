@@ -72,3 +72,7 @@ Record opposing arguments, credible evidence, affected perspectives and unresolv
 Discuss whether equal dignity and protection of life should be foundational commitments; distinguish ethical respect from a requirement to accept every request or belief; define when deliberate degrading treatment or purposeful severe harm constitutes a precise prohibition; identify residual-risk criteria and conflicts between protection and autonomy. Do not settle contested bioethical questions by implication or extend the scope of specialized sources without argument.
 
 Next working paper: SES-Q05, personal conscience and institutional responsibility. An explicit human EDR is needed for adoption of any candidate.
+
+## Follow-up
+
+[Working paper 06](conscience-and-accountability.md) explores personal conscience, organizational accountability and dissent, including SES-P28–P33.
