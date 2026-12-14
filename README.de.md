@@ -218,6 +218,7 @@ Siehe [LICENSE](LICENSE) für die bestehende Lizenz des Repositorys. Für Refere
 - [Arbeitspapier 05: Menschenwürde und Schutz menschlichen Lebens](foundations/human-dignity-and-life.de.md)
 - [Arbeitspapier 06: Persönliches Gewissen und institutionelle Verantwortung](foundations/conscience-and-accountability.de.md)
 - [Arbeitspapier 07: Absicht, Mittel und Folgen unseres Handelns](foundations/intention-means-consequences.de.md)
+- [Arbeitspapier 08: Selbstbestimmung, Freiheit und Manipulation](foundations/autonomy-and-manipulation.de.md)
 - [Vergleichende Analyse: ACM- und IEEE/ACM-Berufskodizes](research/comparative-analysis/professional-codes.de.md)
 - [Vergleichende Analyse: Ethische Leitlinien der GI](research/comparative-analysis/gi-2018.de.md)
 - [Vorlage für ethische Entscheidungsprotokolle](templates/ethical-decision-record.de.md)

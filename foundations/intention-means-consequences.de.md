@@ -81,3 +81,7 @@ Keine Entscheidung ist vorgegeben. Alternativen, Betroffene, plausible Wirkungsp
 ## 7. Vor der Entscheidung zu diskutieren
 
 Akzeptieren wir Zweck, Mittel und Folgen als jeweils notwendige Betrachtungsebenen? Welche Schäden dürfen nach unseren Grenzkandidaten nicht absichtlich als Mittel eingesetzt werden? Wie erkennen wir vorhersehbare, aber unbeabsichtigte Nebenwirkungen, ohne mit dieser Einordnung vermeidbaren Schaden zu entschuldigen? Was ist das glaubhafte Mindestmaß eines Alternativenvergleichs? Menschliche Entscheidungen und Dissens in EDRs festhalten; Verhältnis von P34–P39 zu früheren Thesen klären. Das nächste Papier WP08 untersucht Selbstbestimmung, Freiheit und Manipulation.
+
+## Vertiefung
+
+[Arbeitspapier 08](autonomy-and-manipulation.de.md) untersucht praktische Selbstbestimmung und Manipulation (SES-P40–P45).
