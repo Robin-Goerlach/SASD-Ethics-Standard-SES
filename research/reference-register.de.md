@@ -24,6 +24,9 @@ Status: vorläufige M2-Sichtung, 14.12.2026. Die folgenden Primärquellenseiten 
 | REF-16 | [Stanford Encyclopedia of Philosophy: Dignity](https://plato.stanford.edu/archives/spr2023/entries/dignity/), Frühjahr 2023 | Archiviertes HTML am 14.12.2026 eingesehen; Einleitung, §§1, 1.2.2. Sekundärquelle. |
 | REF-17 | [SEP: Conscience](https://plato.stanford.edu/entries/conscience/), Überarbeitung 01.10.2024 | HTML am 14.12.2026 direkt eingesehen; §§1–6, Pluralismus, Selbstbeurteilung, moralische Integrität und Gewissensfreiheit. Sekundärquelle. |
 | REF-18 | [SEP: Collective Responsibility](https://plato.stanford.edu/entries/collective-responsibility/), Überarbeitung 19.12.2022 | HTML am 14.12.2026 direkt eingesehen; Einleitung, §§1, 3–4, kollektive Handlungsfähigkeit, individuelle Verantwortung und Abhilfe. Sekundärquelle. |
+| REF-19 | [SEP: Doctrine of Double Effect](https://plato.stanford.edu/entries/double-effect/) | HTML am 14.12.2026 eingesehen, §§1, 3–4; beabsichtigte Mittel, Nebenwirkungen, Verhältnismäßigkeit und Kritik. Sekundärquelle. |
+| REF-20 | [SEP: Consequentialism](https://plato.stanford.edu/entries/consequentialism/) | HTML am 14.12.2026 eingesehen, §5; tatsächliche und erwartete Folgen. Sekundärquelle. |
+| REF-21 | Thomas von Aquin, [Summa Theologiae II–II, q.64, a.7](https://www.newadvent.org/summa/3064.htm#article7) | Historischer Primärtext, englische Übersetzung bei New Advent am 14.12.2026 eingesehen; kein Lateinvergleich. Kontextspezifisches theologisches Argument, keine übernommene Regelung. |
 
 ## Untersuchungsfortschritt (14.12.2026)
 
@@ -36,6 +39,8 @@ Status: vorläufige M2-Sichtung, 14.12.2026. Die folgenden Primärquellenseiten 
 - REF-14–REF-16: [Arbeitspapier 05](../foundations/human-dignity-and-life.de.md). Kein Rechtsgutachten und keine philosophische Primärtextanalyse.
 
 - REF-17–REF-18: [Arbeitspapier 06](../foundations/conscience-and-accountability.de.md); REF-01 offizielles HTML erneut geprüft, REF-09 Art. 18 offizieller indexierter Text herangezogen (direkter Zugriff fehlgeschlagen). Keine erschöpfende philosophische oder rechtliche Untersuchung.
+
+- REF-19–REF-21: [Arbeitspapier 07](../foundations/intention-means-consequences.de.md), einschließlich erster gezielter historischer Primärtextlektüre in Übersetzung; breitere Primärliteratur bleibt offen.
 
 ## Erste Vergleichsfragen
 
