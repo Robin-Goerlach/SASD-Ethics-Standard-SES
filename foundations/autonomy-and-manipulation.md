@@ -84,3 +84,7 @@ No case is a finding about actual SASD products. Record user goals, affected non
 ## 8. Discussion gate
 
 Should autonomy be a foundational commitment? Which manipulation practices warrant a narrow prohibition under B04, which belong to minimum design duties, and which remain context-dependent? How far should portability extend beyond statutory rights? Where are legitimate protective restrictions necessary? Record human decisions and dissent in EDRs. Next: WP09, ethical uncertainty.
+
+## Follow-up
+
+[Working paper 09](ethical-uncertainty.md) explores uncertainty, precaution and responsible action (SES-P46–P51).

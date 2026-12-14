@@ -32,6 +32,9 @@ Status: preliminary M2 screening, 2026-12-14. The following primary-source pages
 | REF-24 | [OECD: Dark commercial patterns](https://www.oecd.org/en/publications/dark-commercial-patterns_44f5e846-en.html), 2022-10-26, DOI 10.1787/44f5e846-en | Official abstract consulted 2026-12-14; full report review pending. |
 | REF-25 | [EU Regulation 2022/2065 (DSA)](https://eur-lex.europa.eu/eli/reg/2022/2065), Art. 25, recital 67 | Indexed official excerpts consulted 2026-12-14; direct article retrieval failed; applicability and exclusions require separate legal analysis. |
 | REF-26 | [EU Regulation 2016/679 (GDPR)](https://eur-lex.europa.eu/eli/reg/2016/679), Arts. 7, 20 | Indexed official excerpts consulted 2026-12-14; consent and conditional portability, not universal export rights. |
+| REF-27 | [SEP: Moral Decision-Making Under Uncertainty](https://plato.stanford.edu/entries/moral-decision-uncertainty/), §§1–6 | HTML consulted 2026-12-14; evidence-relative judgment, deep uncertainty, constraints and normative uncertainty. Secondary source. |
+| REF-28 | European Commission, [Communication on the precautionary principle, COM(2000) 1 final](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52000DC0001), 2000-02-02 | Official indexed text and summary consulted 2026-12-14; direct retrieval blocked by access verification. Policy context, not universal SASD legal obligations. |
+| REF-29 | NIST, [AI RMF 1.0, Framing Risk](https://airc.nist.gov/airmf-resources/airmf/1-sec-risk/), 2023, DOI 10.6028/NIST.AI.100-1 | Official HTML excerpt consulted 2026-12-14; measurement, tolerance, prioritization and lifecycle. Voluntary AI framework; revision underway, full document not reviewed. |
 
 ## Review progress (2026-12-14)
 
@@ -48,6 +51,8 @@ Status: preliminary M2 screening, 2026-12-14. The following primary-source pages
 - REF-19–REF-21: [Working paper 07](../foundations/intention-means-consequences.md), including first targeted historical primary-text reading in translation; broader primary literature remains open.
 
 - REF-22–REF-26 and REF-06: [Working paper 08](../foundations/autonomy-and-manipulation.md). W3C §§2.2, 2.4–2.5 rechecked; detailed OECD report and legal applicability review pending.
+
+- REF-27–REF-29: [Working paper 09](../foundations/ethical-uncertainty.md). Direct EU text access blocked; deeper analysis of precaution and complete AI RMF remain open.
 
 ## First comparison questions
 
