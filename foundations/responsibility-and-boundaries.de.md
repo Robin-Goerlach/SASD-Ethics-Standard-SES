@@ -23,10 +23,10 @@ Diese kurzen Beschreibungen sind Ausgangshypothesen für philosophische Recherch
 
 | ID | These | Gegenfrage |
 | --- | --- | --- |
-| SES-P01 | Beabsichtigter Zweck und gewählte Mittel sind gleichermaßen relevant. | Kann ein nützlicher Zweck schädliche Mittel rechtfertigen, oder kann der Verzicht auf schädliche Mittel eine Notlage verschlimmern? |
+| SES-P01 | Sowohl der beabsichtigte Zweck als auch die gewählten Mittel sind relevant. | Kann ein nützlicher Zweck schädliche Mittel rechtfertigen, oder kann der Verzicht auf schädliche Mittel eine Notlage verschlimmern? |
 | SES-P02 | Vernünftigerweise vorhersehbarer Missbrauch verdient vor Veröffentlichung Beachtung. | Welche Pflichten bleiben bei universellen Werkzeugen mit rechtmäßigen Einsatzzwecken? |
 | SES-P03 | Verantwortung wächst mit kausalem Beitrag, Wissen und tatsächlicher Kontrolle. | Kann schwerer Schaden Handeln verlangen, obwohl SASD wenig Kontrolle besitzt? |
-| SES-P04 | Schwerwiegende oder irreversible Unsicherheit kann einen Aufschub rechtfertigen. | Wann schafft gerade der Aufschub eine größere Gefahr? |
+| SES-P04 | Unsicherheit über schwerwiegende oder irreversible Schäden kann einen Aufschub rechtfertigen. | Wann schafft gerade der Aufschub eine größere Gefahr? |
 | SES-P05 | Eine echte rote Linie kann nicht durch Bequemlichkeit oder Gewinn aufgewogen werden. | Wie eng muss sie definiert sein, um Widersprüche in Notfällen zu vermeiden? |
 | SES-P06 | Verantwortung umfasst glaubhafte Meldungen und angemessene Korrekturmaßnahmen nach Veröffentlichung. | Was kann ein kleines Projekt realistisch versprechen, und wie soll eine Einstellung erfolgen? |
 
