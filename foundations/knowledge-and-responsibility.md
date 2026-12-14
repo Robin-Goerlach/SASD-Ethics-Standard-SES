@@ -57,3 +57,7 @@ For each case, compare what was reasonably knowable at the time, the available o
 ## 6. Human discussion gate
 
 Before normative drafting: decide whether the duty to investigate is a separate obligation, what makes an inquiry proportionate, what uncertainty triggers restraint, and how to differentiate honest error from deliberate ignorance. Consider whether these positions unduly burden small projects or leave loopholes. Record the decision and objections in an EDR. The project-specific review workflow remains a separate future work package.
+
+## Follow-up
+
+[Working paper 03](affected-parties.md) examines who is affected and develops proposals SES-P11–P16.

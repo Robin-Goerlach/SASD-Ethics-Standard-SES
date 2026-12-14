@@ -213,6 +213,8 @@ See [LICENSE](LICENSE) for the repository's existing license. The license of thi
 - [Initial reference register](research/reference-register.md)
 - [Working paper 01: Responsibility and boundaries](foundations/responsibility-and-boundaries.md)
 - [Working paper 02: The duty to know](foundations/knowledge-and-responsibility.md)
+- [Working paper 03: To whom do we owe responsibility?](foundations/affected-parties.md)
+- [Comparative review: ACM and IEEE/ACM professional codes](research/comparative-analysis/professional-codes.md)
 - [Comparative review: GI Ethical Guidelines](research/comparative-analysis/gi-2018.md)
 - [Ethical Decision Record template](templates/ethical-decision-record.md)
 

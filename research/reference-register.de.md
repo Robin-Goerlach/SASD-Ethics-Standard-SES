@@ -7,21 +7,23 @@ Status: vorläufige M2-Sichtung, 14.12.2026. Die folgenden Primärquellenseiten 
 | ID | Quelle und Ausgabe | Relevanz / Einschränkung |
 | --- | --- | --- |
 | REF-01 | [Ethische Leitlinien der GI](https://gi.de/ueber-uns/organisation/unsere-ethischen-leitlinien), verabschiedet 29.06.2018 | Artikel 1–12: Kompetenz, Urteilsfähigkeit, Forschung, Zivilcourage, soziale Verantwortung und Selbstbestimmung. Berufsverbandskontext; institutionelle Anwendung untersuchen. |
-| REF-02 | [IEEE-CS/ACM Software Engineering Code of Ethics](https://www.computer.org/education/code-of-ethics), Version 5.2 | Berufspflichten und Pflichtenkonflikte. Indexierte Beschreibung gesichtet; Volltextprüfung offen. |
-| REF-03 | [ACM Code of Ethics](https://www.acm.org/code-of-ethics), 2018 | Kandidat für Schaden, Fairness, Kompetenz und Führung. Direkter Quellenzugriff bei Erstsichtung fehlgeschlagen; Volltextprüfung offen. |
+| REF-02 | [IEEE-CS/ACM Software Engineering Code of Ethics](https://www.computer.org/education/code-of-ethics), Version 5.2 | Berufspflichten und Pflichtenkonflikte. Vollständige HTML-Wiedergabe in Folgeuntersuchung gelesen; direkter offizieller HTML-Zugriff fehlgeschlagen. |
+| REF-03 | [ACM Code of Ethics](https://www.acm.org/code-of-ethics), 2018 | Kandidat für Schaden, Fairness, Kompetenz und Führung. Offizielles PDF in Folgeuntersuchung zugänglich; direkter HTML-Zugriff fehlgeschlagen. |
 | REF-04 | [ISO 26000:2010](https://www.iso.org/standard/42546.html) | Gesellschaftliche Verantwortung von Organisationen, Betroffene und nachhaltige Entwicklung. Nur öffentliches Abstract, kein Volltext; Leitfaden, keine Zertifizierungsnorm. |
 | REF-05 | [UNESCO-Empfehlung zur KI-Ethik](https://www.unesco.org/en/legal-affairs/recommendation-ethics-artificial-intelligence), 23.11.2021 | Werte, Verhältnismäßigkeit, Menschenrechte und Folgenverantwortung im KI-Lebenszyklus; kein allgemeiner Softwarestandard. |
 | REF-06 | [W3C Ethical Web Principles](https://www.w3.org/TR/ethical-web-principles/) | Web-spezifische ethische Gestaltung; genaue Ausgabe bei Detailanalyse erfassen. |
 | REF-07 | [W3C Web Sustainability Guidelines](https://www.w3.org/TR/2026/DNOTE-web-sustainability-guidelines-20261208/), Entwurfsnotiz 08.12.2026 | Digitale Ressourcen- und Lebenszyklusfragen; Entwurf und web-spezifisch, nicht automatisch normativ. |
 | REF-08 | [OECD Due Diligence Guidance for Responsible AI](https://www.oecd.org/en/publications/oecd-due-diligence-guidance-for-responsible-ai_41671712-en.html), 2026, DOI 10.1787/41671712-en | Risikoerkennung, Schadensminderung und Verantwortung; KI- und Unternehmenskontext. |
 | REF-09 | [Allgemeine Erklärung der Menschenrechte der UN](https://www.un.org/en/about-us/universal-declaration-of-human-rights), 1948 | Öffentlich nachvollziehbare Referenz für Würde, Rechte und Freiheiten; Erklärung, kein Softwarekodex und kein Ersatz für Rechtsprüfung. |
-
 | REF-10 | [Stanford Encyclopedia of Philosophy: The Epistemic Condition for Moral Responsibility](https://plato.stanford.edu/entries/moral-responsibility-epistemic/), inhaltliche Überarbeitung 04.10.2022 | Vollständiges HTML am 14.12.2026 zugänglich; Abschnitte 1–3 untersuchen umstrittene Auffassungen zu Wissen und Vorwerfbarkeit. Philosophische Sekundärquelle, kein normativer Standard. |
+| REF-11 | [UNESCO-Erklärung über die Verantwortung heutiger gegenüber zukünftigen Generationen](https://www.unesco.org/en/legal-affairs/declaration-responsibilities-present-generations-towards-future-generations), 12.11.1997 | Offizielles HTML am 14.12.2026 gelesen; Art. 1, 4–6, langfristige und ökologische Interessen. Erklärung, kein Softwarestandard. |
+| REF-12 | [Stanford Encyclopedia of Philosophy: Environmental Ethics](https://plato.stanford.edu/entries/ethics-environmental/), Überarbeitung 03.12.2021 | HTML am 14.12.2026 gelesen; Abschnitt 1, konkurrierende Begründungen moralischer Berücksichtigung der Natur. Sekundärquelle. |
 
 ## Untersuchungsfortschritt (14.12.2026)
 
 - REF-01: [erste vergleichende Analyse](comparative-analysis/gi-2018.de.md), offizielles deutsches und englisches HTML gelesen.
-- REF-02 und REF-03: direkter Zugriff auf die offiziellen Volltexte fehlgeschlagen; indexierte Beschreibungen sind kein Ersatz. Detailvergleich offen.
+- REF-02 und REF-03: [gezielter Vergleich](comparative-analysis/professional-codes.de.md) anhand vollständiger HTML-Wiedergabe des gemeinsamen Kodex und offiziellem ACM-PDF; vollständiges Klauselverzeichnis offen.
+- REF-11 und REF-12: im [Arbeitspapier 03](../foundations/affected-parties.de.md) verwendet.
 - REF-10: im [Arbeitspapier 02](../foundations/knowledge-and-responsibility.de.md) verwendet; philosophische Primärliteratur bleibt zu untersuchen.
 
 ## Erste Vergleichsfragen

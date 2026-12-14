@@ -57,3 +57,7 @@ Je Fall vergleichen: damals vernünftigerweise Erkennbares, verfügbare Optionen
 ## 6. Menschliche Diskussion vor der Entscheidung
 
 Vor normativer Formulierung klären: Ist die Untersuchungspflicht eine eigenständige Pflicht, was macht eine Untersuchung angemessen, welche Unsicherheit erfordert Zurückhaltung und wie unterscheiden wir ehrlichen Irrtum von bewusstem Wegsehen? Prüfen, ob die Positionen kleine Projekte überfordern oder Schlupflöcher lassen. Entscheidung und Einwände im EDR festhalten. Der projektspezifische Prüfablauf bleibt ein getrenntes zukünftiges Arbeitspaket.
+
+## Vertiefung
+
+[Arbeitspapier 03](affected-parties.de.md) untersucht Betroffene und entwickelt die Thesen SES-P11–P16.
