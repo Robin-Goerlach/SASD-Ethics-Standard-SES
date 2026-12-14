@@ -19,6 +19,9 @@ Status: vorläufige M2-Sichtung, 14.12.2026. Die folgenden Primärquellenseiten 
 | REF-11 | [UNESCO-Erklärung über die Verantwortung heutiger gegenüber zukünftigen Generationen](https://www.unesco.org/en/legal-affairs/declaration-responsibilities-present-generations-towards-future-generations), 12.11.1997 | Offizielles HTML am 14.12.2026 gelesen; Art. 1, 4–6, langfristige und ökologische Interessen. Erklärung, kein Softwarestandard. |
 | REF-12 | [Stanford Encyclopedia of Philosophy: Environmental Ethics](https://plato.stanford.edu/entries/ethics-environmental/), Überarbeitung 03.12.2021 | HTML am 14.12.2026 gelesen; Abschnitt 1, konkurrierende Begründungen moralischer Berücksichtigung der Natur. Sekundärquelle. |
 | REF-13 | [Stanford Encyclopedia of Philosophy: Deontological Ethics](https://plato.stanford.edu/entries/Ethics-deontological/), Abschnitte 3–4 | HTML am 14.12.2026 eingesehen; strikte, Schwellenwert- und gemischte Ansätze. Sekundärquelle; siehe [Arbeitspapier 04](../foundations/ethical-boundaries.de.md). |
+| REF-14 | Grundgesetz, [Art. 1](https://www.gesetze-im-internet.de/gg/art_1.html), [Art. 2](https://www.gesetze-im-internet.de/gg/art_2.html) | 14.12.2026: offizielles HTML Art. 1 geprüft; offizieller indexierter Text Art. 2. Verfassungsrechtlicher Bezug; unmittelbare staatliche Pflichten nicht mit privaten Pflichten gleichgesetzt. |
+| REF-15 | [UNESCO-Erklärung über Bioethik und Menschenrechte](https://www.unesco.org/en/legal-affairs/universal-declaration-bioethics-and-human-rights), 2005 | Offizielles HTML am 14.12.2026 geprüft, Art. 3–8, 10–12, 18–20; Geltungsbereich Medizin und Lebenswissenschaften. |
+| REF-16 | [Stanford Encyclopedia of Philosophy: Dignity](https://plato.stanford.edu/archives/spr2023/entries/dignity/), Frühjahr 2023 | Archiviertes HTML am 14.12.2026 eingesehen; Einleitung, §§1, 1.2.2. Sekundärquelle. |
 
 ## Untersuchungsfortschritt (14.12.2026)
 
@@ -26,6 +29,9 @@ Status: vorläufige M2-Sichtung, 14.12.2026. Die folgenden Primärquellenseiten 
 - REF-02 und REF-03: [gezielter Vergleich](comparative-analysis/professional-codes.de.md) anhand vollständiger HTML-Wiedergabe des gemeinsamen Kodex und offiziellem ACM-PDF; vollständiges Klauselverzeichnis offen.
 - REF-11 und REF-12: im [Arbeitspapier 03](../foundations/affected-parties.de.md) verwendet.
 - REF-10: im [Arbeitspapier 02](../foundations/knowledge-and-responsibility.de.md) verwendet; philosophische Primärliteratur bleibt zu untersuchen.
+
+- REF-09: offizieller indexierter Text für WP05 herangezogen; direktes Öffnen der UN-Seite in dieser Sitzung fehlgeschlagen.
+- REF-14–REF-16: [Arbeitspapier 05](../foundations/human-dignity-and-life.de.md). Kein Rechtsgutachten und keine philosophische Primärtextanalyse.
 
 ## Erste Vergleichsfragen
 

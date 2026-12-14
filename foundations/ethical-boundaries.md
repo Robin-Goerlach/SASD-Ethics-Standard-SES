@@ -68,3 +68,7 @@ No outcome is predetermined. Test the rule against plausible benign cases as wel
 For each candidate, record its ethical rationale, exact prohibited objective or conduct, affected parties, applicability and non-applicability, foreseeable misuse, evidence, counterexamples, conflicts with other duties, and consequences of refusal or withdrawal. A restriction on a project domain is distinct from a prohibition of a particular act. Use an EDR and explicit human adoption; do not convert the candidate identifier into an adopted requirement merely by merging documentation.
 
 Next discussion: which of SES-B01–B07 are genuinely non-negotiable, which need narrower definitions, and which are risk-based minimum duties? The remaining philosophical approaches, including the role of conscience (Q05), require separate study.
+
+## Follow-up
+
+[Working paper 05](human-dignity-and-life.md) examines equal dignity and the protection of life, including SES-P22–P27.
