@@ -19,6 +19,9 @@ Status: preliminary M2 screening, 2026-12-14. The following primary-source pages
 | REF-11 | [UNESCO Declaration on the Responsibilities of the Present Generations Towards Future Generations](https://www.unesco.org/en/legal-affairs/declaration-responsibilities-present-generations-towards-future-generations), 1997-11-12 | Official HTML consulted 2026-12-14; articles 1, 4–6, long-term and ecological interests. Declaration, not a software standard. |
 | REF-12 | [Stanford Encyclopedia of Philosophy: Environmental Ethics](https://plato.stanford.edu/entries/ethics-environmental/), revision 2021-12-03 | HTML consulted 2026-12-14; section 1, competing grounds for moral consideration of nature. Secondary source. |
 | REF-13 | [Stanford Encyclopedia of Philosophy: Deontological Ethics](https://plato.stanford.edu/entries/Ethics-deontological/), sections 3–4 | HTML consulted 2026-12-14; competing strict, threshold and mixed theories. Secondary source; see [Working paper 04](../foundations/ethical-boundaries.md). |
+| REF-14 | German Basic Law, [Art. 1](https://www.gesetze-im-internet.de/gg/art_1.html), [Art. 2](https://www.gesetze-im-internet.de/gg/art_2.html) | 2026-12-14: Art. 1 official HTML reviewed; Art. 2 official indexed text. Constitutional reference; direct state duties not assumed to be identical private duties. |
+| REF-15 | [UNESCO Universal Declaration on Bioethics and Human Rights](https://www.unesco.org/en/legal-affairs/universal-declaration-bioethics-and-human-rights), 2005 | Official HTML reviewed 2026-12-14, Arts. 3–8, 10–12, 18–20; scope in medicine and life sciences. |
+| REF-16 | [Stanford Encyclopedia of Philosophy: Dignity](https://plato.stanford.edu/archives/spr2023/entries/dignity/), Spring 2023 | Archived HTML consulted 2026-12-14; introduction, §§1, 1.2.2. Secondary source. |
 
 ## Review progress (2026-12-14)
 
@@ -26,6 +29,9 @@ Status: preliminary M2 screening, 2026-12-14. The following primary-source pages
 - REF-02 and REF-03: [targeted comparison](comparative-analysis/professional-codes.md) based on full HTML reproduction of the joint code and official ACM PDF; complete clause inventory pending.
 - REF-11 and REF-12: used in [Working paper 03](../foundations/affected-parties.md).
 - REF-10: used in [Working paper 02](../foundations/knowledge-and-responsibility.md); primary philosophical literature remains to be studied.
+
+- REF-09: official indexed text consulted for WP05; direct UN page opening unsuccessful this session.
+- REF-14–REF-16: [Working paper 05](../foundations/human-dignity-and-life.md). No legal opinion or primary philosophical text analysis.
 
 ## First comparison questions
 

@@ -68,3 +68,7 @@ Kein Ergebnis ist vorgegeben. Regel sowohl an plausiblen unbedenklichen als auch
 Je Kandidat ethische Begründung, exakt verbotenes Ziel oder Verhalten, Betroffene, Anwendbarkeit und Nichtanwendbarkeit, vorhersehbaren Missbrauch, Belege, Gegenbeispiele, Konflikte mit anderen Pflichten und Folgen von Ablehnung oder Rückzug dokumentieren. Eine Beschränkung eines Projektbereichs unterscheidet sich vom Verbot einer bestimmten Handlung. EDR und ausdrückliche menschliche Verabschiedung verwenden; die Kandidatenkennung nicht allein durch Zusammenführung der Dokumentation in eine verabschiedete Anforderung umwandeln.
 
 Nächste Diskussion: Welche SES-B01–B07 sind tatsächlich nicht verhandelbar, welche benötigen engere Definitionen und welche sind risikobezogene Mindestpflichten? Die übrigen philosophischen Ansätze, einschließlich der Rolle des Gewissens (Q05), erfordern eigene Untersuchungen.
+
+## Vertiefung
+
+[Arbeitspapier 05](human-dignity-and-life.de.md) untersucht gleiche Würde und Lebensschutz einschließlich SES-P22–P27.
