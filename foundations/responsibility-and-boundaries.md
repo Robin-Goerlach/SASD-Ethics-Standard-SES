@@ -47,3 +47,7 @@ No test has a predetermined answer. Each should record options, affected parties
 Define what counts as a red line versus an ordinary defeasible duty; whether and how absolute prohibitions interact with other duties; what investigation is reasonable for different risk levels; when to refuse a project, restrict distribution or seek independent advice; and where ongoing responsibility ends.
 
 The immediate task is to discuss SES-Q01: should responsibility be grounded primarily in what we intend, what we do, what we could reasonably foresee, or a structured combination? No final priority or specific prohibited domain is presumed.
+
+## Follow-up
+
+[Working paper 02 — The duty to know](knowledge-and-responsibility.md) develops SES-Q01 and Q06, including candidate propositions SES-P07–P10.

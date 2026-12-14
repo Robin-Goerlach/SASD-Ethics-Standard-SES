@@ -47,3 +47,7 @@ Kein Fall besitzt eine vorgegebene Antwort. Optionen, Betroffene, Schwere, Unsic
 Bestimmen, was eine rote Linie von einer gewöhnlichen abwägbaren Pflicht unterscheidet; ob und wie absolute Verbote mit anderen Pflichten zusammenwirken; welche Nachforschung bei unterschiedlichen Risiken zumutbar ist; wann ein Projekt abzulehnen, die Verbreitung einzuschränken oder unabhängiger Rat einzuholen ist; und wo fortdauernde Verantwortung endet.
 
 Die unmittelbare Aufgabe ist die Diskussion von SES-Q01: Soll Verantwortung primär auf dem beruhen, was wir beabsichtigen, was wir tun, was wir vernünftigerweise vorhersehen können, oder auf einer strukturierten Kombination? Kein endgültiger Vorrang und kein bestimmter verbotener Anwendungsbereich werden vorausgesetzt.
+
+## Vertiefung
+
+[Arbeitspapier 02 — Die Pflicht, sich Wissen anzueignen](knowledge-and-responsibility.de.md) vertieft SES-Q01 und Q06 einschließlich der Thesen SES-P07–P10.

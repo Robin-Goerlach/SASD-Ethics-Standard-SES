@@ -16,6 +16,14 @@ Status: vorläufige M2-Sichtung, 14.12.2026. Die folgenden Primärquellenseiten 
 | REF-08 | [OECD Due Diligence Guidance for Responsible AI](https://www.oecd.org/en/publications/oecd-due-diligence-guidance-for-responsible-ai_41671712-en.html), 2026, DOI 10.1787/41671712-en | Risikoerkennung, Schadensminderung und Verantwortung; KI- und Unternehmenskontext. |
 | REF-09 | [Allgemeine Erklärung der Menschenrechte der UN](https://www.un.org/en/about-us/universal-declaration-of-human-rights), 1948 | Öffentlich nachvollziehbare Referenz für Würde, Rechte und Freiheiten; Erklärung, kein Softwarekodex und kein Ersatz für Rechtsprüfung. |
 
+| REF-10 | [Stanford Encyclopedia of Philosophy: The Epistemic Condition for Moral Responsibility](https://plato.stanford.edu/entries/moral-responsibility-epistemic/), inhaltliche Überarbeitung 04.10.2022 | Vollständiges HTML am 14.12.2026 zugänglich; Abschnitte 1–3 untersuchen umstrittene Auffassungen zu Wissen und Vorwerfbarkeit. Philosophische Sekundärquelle, kein normativer Standard. |
+
+## Untersuchungsfortschritt (14.12.2026)
+
+- REF-01: [erste vergleichende Analyse](comparative-analysis/gi-2018.de.md), offizielles deutsches und englisches HTML gelesen.
+- REF-02 und REF-03: direkter Zugriff auf die offiziellen Volltexte fehlgeschlagen; indexierte Beschreibungen sind kein Ersatz. Detailvergleich offen.
+- REF-10: im [Arbeitspapier 02](../foundations/knowledge-and-responsibility.de.md) verwendet; philosophische Primärliteratur bleibt zu untersuchen.
+
 ## Erste Vergleichsfragen
 
 Wie lassen sich bei der GI Kompetenz und moralische Urteilsbildung praktisch umsetzen, ohne vorzugeben, eine Checkliste löse jeden Konflikt? Wie sollte in den Softwareentwickler-Kodizes das Gemeinwohl zu Kundenanweisungen stehen? Welche ISO-Hinweise zur gesellschaftlichen Verantwortung sind für kleine Organisationen praktikabel? Welche Lebenszykluspraktiken von UNESCO und OECD sind außerhalb der KI nützlich? Wie lassen sich Nachhaltigkeit und Selbstbestimmung aus W3C außerhalb des Webs beurteilen? Wie sollten konkurrierende Rechte und Betroffene im Sinne der UN-Erklärung berücksichtigt werden?

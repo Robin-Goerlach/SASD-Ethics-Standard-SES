@@ -16,6 +16,14 @@ Status: preliminary M2 screening, 2026-12-14. The following primary-source pages
 | REF-08 | [OECD Due Diligence Guidance for Responsible AI](https://www.oecd.org/en/publications/oecd-due-diligence-guidance-for-responsible-ai_41671712-en.html), 2026, DOI 10.1787/41671712-en | Risk identification, mitigation and accountability; AI and business context. |
 | REF-09 | [UN Universal Declaration of Human Rights](https://www.un.org/en/about-us/universal-declaration-of-human-rights), 1948 | Publicly recognizable reference for dignity, rights and freedoms; declaration, not a software code or substitute for legal analysis. |
 
+| REF-10 | [Stanford Encyclopedia of Philosophy: The Epistemic Condition for Moral Responsibility](https://plato.stanford.edu/entries/moral-responsibility-epistemic/), substantive revision 2022-10-04 | Accessible full HTML on 2026-12-14; sections 1–3 survey disputed accounts of knowledge and blame. Secondary philosophical source, not a normative standard. |
+
+## Review progress (2026-12-14)
+
+- REF-01: [first comparative review](comparative-analysis/gi-2018.md), official German and English HTML consulted.
+- REF-02 and REF-03: direct access to official full texts unsuccessful; indexed descriptions are not a substitute. Detailed comparison pending.
+- REF-10: used in [Working paper 02](../foundations/knowledge-and-responsibility.md); primary philosophical literature remains to be studied.
+
 ## First comparison questions
 
 For GI, how can competence and moral judgment be made practical without pretending a checklist resolves every conflict? For the software engineering codes, how should public welfare relate to client instructions? For ISO, what social-responsibility guidance is practical for a small organization? For UNESCO and OECD, which lifecycle practices are useful outside AI? For W3C, how can sustainability and user agency be assessed outside the web? For the UN declaration, how should competing rights and affected parties be represented?

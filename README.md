@@ -212,6 +212,8 @@ See [LICENSE](LICENSE) for the repository's existing license. The license of thi
 - [Research agenda](research/research-agenda.md)
 - [Initial reference register](research/reference-register.md)
 - [Working paper 01: Responsibility and boundaries](foundations/responsibility-and-boundaries.md)
+- [Working paper 02: The duty to know](foundations/knowledge-and-responsibility.md)
+- [Comparative review: GI Ethical Guidelines](research/comparative-analysis/gi-2018.md)
 - [Ethical Decision Record template](templates/ethical-decision-record.md)
 
 All are proposals or research; no adoption is implied.

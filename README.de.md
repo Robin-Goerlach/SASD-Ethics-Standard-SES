@@ -212,6 +212,8 @@ Siehe [LICENSE](LICENSE) für die bestehende Lizenz des Repositorys. Für Refere
 - [Forschungsagenda](research/research-agenda.de.md)
 - [Erstes Quellenregister](research/reference-register.de.md)
 - [Arbeitspapier 01: Verantwortung und Grenzen](foundations/responsibility-and-boundaries.de.md)
+- [Arbeitspapier 02: Die Pflicht, sich Wissen anzueignen](foundations/knowledge-and-responsibility.de.md)
+- [Vergleichende Analyse: Ethische Leitlinien der GI](research/comparative-analysis/gi-2018.de.md)
 - [Vorlage für ethische Entscheidungsprotokolle](templates/ethical-decision-record.de.md)
 
 Alle Dokumente sind Vorschläge oder Forschungsunterlagen; keine Verabschiedung wird unterstellt.
