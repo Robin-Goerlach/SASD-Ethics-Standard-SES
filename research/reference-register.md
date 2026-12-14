@@ -1,0 +1,23 @@
+# Initial reference register
+
+[Deutsch](reference-register.de.md) | [Research agenda](research-agenda.md)
+
+Status: preliminary M2 screening, 2026-12-14. The following primary-source pages or their indexed descriptions were consulted. This is a research queue, not a full clause-by-clause comparison or incorporation into SES.
+
+| ID | Source and edition | Relevance / limitation |
+| --- | --- | --- |
+| REF-01 | [GI Ethical Guidelines](https://gi.de/ueber-uns/organisation/unsere-ethischen-leitlinien), adopted 2018-06-29 | Articles 1–12: competence, judgment, research, courage, social responsibility and self-determination. Professional association context; investigate institutional application. |
+| REF-02 | [IEEE-CS/ACM Software Engineering Code of Ethics](https://www.computer.org/education/code-of-ethics), version 5.2 | Professional responsibilities and conflicting duties. Indexed description consulted; full text still to review. |
+| REF-03 | [ACM Code of Ethics](https://www.acm.org/code-of-ethics), 2018 | Candidate for harm, fairness, competence and leadership. Direct source access failed in initial screening; full text pending. |
+| REF-04 | [ISO 26000:2010](https://www.iso.org/standard/42546.html) | Organizational social responsibility, stakeholders and sustainable development. Public abstract only, not full text; guidance, not a certification standard. |
+| REF-05 | [UNESCO Recommendation on the Ethics of AI](https://www.unesco.org/en/legal-affairs/recommendation-ethics-artificial-intelligence), 2021-11-23 | Values, proportionality, human rights and impact governance over the AI lifecycle; not a general software standard. |
+| REF-06 | [W3C Ethical Web Principles](https://www.w3.org/TR/ethical-web-principles/) | Web-specific ethical design; capture exact edition during detailed analysis. |
+| REF-07 | [W3C Web Sustainability Guidelines](https://www.w3.org/TR/2026/DNOTE-web-sustainability-guidelines-20261208/), draft note 2026-12-08 | Digital resource and lifecycle questions; draft and web-specific, not automatically normative. |
+| REF-08 | [OECD Due Diligence Guidance for Responsible AI](https://www.oecd.org/en/publications/oecd-due-diligence-guidance-for-responsible-ai_41671712-en.html), 2026, DOI 10.1787/41671712-en | Risk identification, mitigation and accountability; AI and business context. |
+| REF-09 | [UN Universal Declaration of Human Rights](https://www.un.org/en/about-us/universal-declaration-of-human-rights), 1948 | Publicly recognizable reference for dignity, rights and freedoms; declaration, not a software code or substitute for legal analysis. |
+
+## First comparison questions
+
+For GI, how can competence and moral judgment be made practical without pretending a checklist resolves every conflict? For the software engineering codes, how should public welfare relate to client instructions? For ISO, what social-responsibility guidance is practical for a small organization? For UNESCO and OECD, which lifecycle practices are useful outside AI? For W3C, how can sustainability and user agency be assessed outside the web? For the UN declaration, how should competing rights and affected parties be represented?
+
+Additional research needed: primary philosophy and peer-reviewed ethics literature, accessibility and lifecycle measurement methods, responsible security research, engineering safety, and environmental ethics. Obtain lawful access to restricted sources. Record source version, access date, relevant section, original context, own interpretation, counterarguments and potential SES implications. No external framework is adopted automatically.

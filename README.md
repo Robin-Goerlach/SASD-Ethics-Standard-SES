@@ -204,3 +204,14 @@ See [LICENSE](LICENSE) for the repository's existing license. The license of thi
 ---
 
 **The purpose of the SES is not to declare ourselves ethical, but to establish a framework by which we are willing to examine, question and measure our own conduct.**
+
+## Working documents (pre-draft)
+
+- [Development procedure](governance/standard-development.md)
+- [Requirements for SES itself](governance/standard-requirements.md)
+- [Research agenda](research/research-agenda.md)
+- [Initial reference register](research/reference-register.md)
+- [Working paper 01: Responsibility and boundaries](foundations/responsibility-and-boundaries.md)
+- [Ethical Decision Record template](templates/ethical-decision-record.md)
+
+All are proposals or research; no adoption is implied.
