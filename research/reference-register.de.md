@@ -18,6 +18,7 @@ Status: vorläufige M2-Sichtung, 14.12.2026. Die folgenden Primärquellenseiten 
 | REF-10 | [Stanford Encyclopedia of Philosophy: The Epistemic Condition for Moral Responsibility](https://plato.stanford.edu/entries/moral-responsibility-epistemic/), inhaltliche Überarbeitung 04.10.2022 | Vollständiges HTML am 14.12.2026 zugänglich; Abschnitte 1–3 untersuchen umstrittene Auffassungen zu Wissen und Vorwerfbarkeit. Philosophische Sekundärquelle, kein normativer Standard. |
 | REF-11 | [UNESCO-Erklärung über die Verantwortung heutiger gegenüber zukünftigen Generationen](https://www.unesco.org/en/legal-affairs/declaration-responsibilities-present-generations-towards-future-generations), 12.11.1997 | Offizielles HTML am 14.12.2026 gelesen; Art. 1, 4–6, langfristige und ökologische Interessen. Erklärung, kein Softwarestandard. |
 | REF-12 | [Stanford Encyclopedia of Philosophy: Environmental Ethics](https://plato.stanford.edu/entries/ethics-environmental/), Überarbeitung 03.12.2021 | HTML am 14.12.2026 gelesen; Abschnitt 1, konkurrierende Begründungen moralischer Berücksichtigung der Natur. Sekundärquelle. |
+| REF-13 | [Stanford Encyclopedia of Philosophy: Deontological Ethics](https://plato.stanford.edu/entries/Ethics-deontological/), Abschnitte 3–4 | HTML am 14.12.2026 eingesehen; strikte, Schwellenwert- und gemischte Ansätze. Sekundärquelle; siehe [Arbeitspapier 04](../foundations/ethical-boundaries.de.md). |
 
 ## Untersuchungsfortschritt (14.12.2026)
 

@@ -214,8 +214,9 @@ See [LICENSE](LICENSE) for the repository's existing license. The license of thi
 - [Working paper 01: Responsibility and boundaries](foundations/responsibility-and-boundaries.md)
 - [Working paper 02: The duty to know](foundations/knowledge-and-responsibility.md)
 - [Working paper 03: To whom do we owe responsibility?](foundations/affected-parties.md)
+- [Working paper 04: Ethical boundaries and conflicting duties](foundations/ethical-boundaries.md)
 - [Comparative review: ACM and IEEE/ACM professional codes](research/comparative-analysis/professional-codes.md)
 - [Comparative review: GI Ethical Guidelines](research/comparative-analysis/gi-2018.md)
 - [Ethical Decision Record template](templates/ethical-decision-record.md)
 
-All are proposals or research; no adoption is implied.
+All are proposals or research; no adoption is implied. Merging working documents into main consolidates the research baseline; it does not adopt SES or authorize a project.

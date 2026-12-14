@@ -65,3 +65,7 @@ Kein Ergebnis ist vorgegeben. Je Fall Betroffene, plausible Wirkungspfade, Alter
 Akzeptiert SASD wesentliche Betroffenheit statt Vertragsbeziehungen als Ausgangspunkt der Untersuchung? Soll Umweltschutz ausdrücklich einen eigenständigen Platz im SES erhalten, auch wenn kein unmittelbarer menschlicher Schaden nachweisbar ist? Wie berücksichtigen wir Menschen mit begrenzter Wahl besonders, ohne ihre Selbstbestimmung zu verneinen? Welche Grenzen sind bei indirekten, kumulativen oder zukünftigen Wirkungen zumutbar?
 
 Die nächste Forschungsfrage SES-Q03 untersucht Rechte, nicht verhandelbare Grenzen und konkurrierende Pflichten. Dieses Papier verabschiedet weder Geltungsbereich noch Grenzen.
+
+## Vertiefung
+
+[Arbeitspapier 04](ethical-boundaries.de.md) diskutiert Grenzkandidaten SES-B01–B07 und Thesen SES-P17–P21.

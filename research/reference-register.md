@@ -18,6 +18,7 @@ Status: preliminary M2 screening, 2026-12-14. The following primary-source pages
 | REF-10 | [Stanford Encyclopedia of Philosophy: The Epistemic Condition for Moral Responsibility](https://plato.stanford.edu/entries/moral-responsibility-epistemic/), substantive revision 2022-10-04 | Accessible full HTML on 2026-12-14; sections 1–3 survey disputed accounts of knowledge and blame. Secondary philosophical source, not a normative standard. |
 | REF-11 | [UNESCO Declaration on the Responsibilities of the Present Generations Towards Future Generations](https://www.unesco.org/en/legal-affairs/declaration-responsibilities-present-generations-towards-future-generations), 1997-11-12 | Official HTML consulted 2026-12-14; articles 1, 4–6, long-term and ecological interests. Declaration, not a software standard. |
 | REF-12 | [Stanford Encyclopedia of Philosophy: Environmental Ethics](https://plato.stanford.edu/entries/ethics-environmental/), revision 2021-12-03 | HTML consulted 2026-12-14; section 1, competing grounds for moral consideration of nature. Secondary source. |
+| REF-13 | [Stanford Encyclopedia of Philosophy: Deontological Ethics](https://plato.stanford.edu/entries/Ethics-deontological/), sections 3–4 | HTML consulted 2026-12-14; competing strict, threshold and mixed theories. Secondary source; see [Working paper 04](../foundations/ethical-boundaries.md). |
 
 ## Review progress (2026-12-14)
 

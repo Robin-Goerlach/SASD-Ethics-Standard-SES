@@ -65,3 +65,7 @@ No outcome is predetermined. In each case record affected groups, plausible impa
 Does SASD accept material affectedness rather than contractual relationship as the starting point for inquiry? Should ecological protection have an explicit independent place in SES even where no immediate human harm is demonstrable? How do we give additional attention to people with limited choice without denying their agency? What limits are reasonable for indirect, cumulative or future effects?
 
 The next research question, SES-Q03, will examine rights, non-negotiable boundaries and competing duties. No scope or boundary is adopted through this paper.
+
+## Follow-up
+
+[Working paper 04](ethical-boundaries.md) discusses candidate boundaries SES-B01–B07 and proposals SES-P17–P21.
