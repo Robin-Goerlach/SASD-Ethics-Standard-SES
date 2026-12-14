@@ -22,6 +22,8 @@ Status: vorläufige M2-Sichtung, 14.12.2026. Die folgenden Primärquellenseiten 
 | REF-14 | Grundgesetz, [Art. 1](https://www.gesetze-im-internet.de/gg/art_1.html), [Art. 2](https://www.gesetze-im-internet.de/gg/art_2.html) | 14.12.2026: offizielles HTML Art. 1 geprüft; offizieller indexierter Text Art. 2. Verfassungsrechtlicher Bezug; unmittelbare staatliche Pflichten nicht mit privaten Pflichten gleichgesetzt. |
 | REF-15 | [UNESCO-Erklärung über Bioethik und Menschenrechte](https://www.unesco.org/en/legal-affairs/universal-declaration-bioethics-and-human-rights), 2005 | Offizielles HTML am 14.12.2026 geprüft, Art. 3–8, 10–12, 18–20; Geltungsbereich Medizin und Lebenswissenschaften. |
 | REF-16 | [Stanford Encyclopedia of Philosophy: Dignity](https://plato.stanford.edu/archives/spr2023/entries/dignity/), Frühjahr 2023 | Archiviertes HTML am 14.12.2026 eingesehen; Einleitung, §§1, 1.2.2. Sekundärquelle. |
+| REF-17 | [SEP: Conscience](https://plato.stanford.edu/entries/conscience/), Überarbeitung 01.10.2024 | HTML am 14.12.2026 direkt eingesehen; §§1–6, Pluralismus, Selbstbeurteilung, moralische Integrität und Gewissensfreiheit. Sekundärquelle. |
+| REF-18 | [SEP: Collective Responsibility](https://plato.stanford.edu/entries/collective-responsibility/), Überarbeitung 19.12.2022 | HTML am 14.12.2026 direkt eingesehen; Einleitung, §§1, 3–4, kollektive Handlungsfähigkeit, individuelle Verantwortung und Abhilfe. Sekundärquelle. |
 
 ## Untersuchungsfortschritt (14.12.2026)
 
@@ -32,6 +34,8 @@ Status: vorläufige M2-Sichtung, 14.12.2026. Die folgenden Primärquellenseiten 
 
 - REF-09: offizieller indexierter Text für WP05 herangezogen; direktes Öffnen der UN-Seite in dieser Sitzung fehlgeschlagen.
 - REF-14–REF-16: [Arbeitspapier 05](../foundations/human-dignity-and-life.de.md). Kein Rechtsgutachten und keine philosophische Primärtextanalyse.
+
+- REF-17–REF-18: [Arbeitspapier 06](../foundations/conscience-and-accountability.de.md); REF-01 offizielles HTML erneut geprüft, REF-09 Art. 18 offizieller indexierter Text herangezogen (direkter Zugriff fehlgeschlagen). Keine erschöpfende philosophische oder rechtliche Untersuchung.
 
 ## Erste Vergleichsfragen
 

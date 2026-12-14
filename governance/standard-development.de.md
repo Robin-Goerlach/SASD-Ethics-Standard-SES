@@ -35,6 +35,8 @@ Die Entscheidung über einen Vorschlag macht keinen gesamten Entwurf verbindlich
 
 Interessenkonflikte offenlegen, insbesondere wenn Prüfer und Projektentwickler dieselbe Person sind. Bei schwerwiegenden, irreversiblen oder unsicheren Risiken geeignete unabhängige fachliche Beratung einholen; fehlt diese, ist das zu dokumentieren und keine Freigabe zu unterstellen. KI darf recherchieren und kritisieren, aber weder freigeben noch als unabhängiger menschlicher Prüfer gelten. Kritik ist auch ohne Übereinstimmung mit der Weltanschauung von SASD willkommen.
 
+Die vorgeschlagene ethische Grundlage und offene Fragen zu Gewissenseinwänden, alternativen Prüfwegen und Grenzen KI-gestützter Prüfung werden in [Arbeitspapier 06](../foundations/conscience-and-accountability.de.md) untersucht. Das Arbeitspapier richtet selbst keinen Meldeweg ein und ist keine verabschiedete Regelung.
+
 ## 5. Änderungen, Bedenken und Verantwortung
 
 Offene Fragen in Issues, Textvorschläge in Pull Requests bearbeiten. Wesentliche Änderungen mit Begründung, Belegen, Dissens und Auswirkungen auf bereits bewertete Projekte dokumentieren. Bei wesentlichen Änderungen oder glaubhaften Schadenshinweisen erneut prüfen; vor Verabschiedung ein regelmäßiges Prüfintervall festlegen. Vor SES 1.0 vertraulichen Meldeweg und Zuständigkeit für Reaktionen bestimmen. Keine personenbezogenen Unterlagen, vertraulichen Details oder Anleitungen zur Ausnutzung von Sicherheitslücken veröffentlichen. Keine Zertifizierungs- oder Konformitätsbehauptung ohne konkrete Version, Prüfumfang und Belege.
