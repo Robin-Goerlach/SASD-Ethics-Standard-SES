@@ -32,6 +32,9 @@ Status: vorläufige M2-Sichtung, 14.12.2026. Die folgenden Primärquellenseiten 
 | REF-24 | [OECD: Dark commercial patterns](https://www.oecd.org/en/publications/dark-commercial-patterns_44f5e846-en.html), 26.10.2022, DOI 10.1787/44f5e846-en | Offizielle Zusammenfassung am 14.12.2026 eingesehen; Vollbericht noch nicht ausgewertet. |
 | REF-25 | [EU-Verordnung 2022/2065 (DSA)](https://eur-lex.europa.eu/eli/reg/2022/2065), Art. 25, Erwägungsgrund 67 | Indexierte offizielle Auszüge am 14.12.2026 herangezogen; direkter Artikelabruf scheiterte; Anwendbarkeit und Ausnahmen bedürfen gesonderter Rechtsprüfung. |
 | REF-26 | [EU-Verordnung 2016/679 (DSGVO)](https://eur-lex.europa.eu/eli/reg/2016/679), Art. 7, 20 | Indexierte offizielle Auszüge am 14.12.2026 herangezogen; Einwilligung und bedingte Portabilität, kein universelles Exportrecht. |
+| REF-27 | [SEP: Moral Decision-Making Under Uncertainty](https://plato.stanford.edu/entries/moral-decision-uncertainty/), §§1–6 | HTML am 14.12.2026 eingesehen; evidenzbezogene Urteile, tiefe Unsicherheit, Grenzen und normative Unsicherheit. Sekundärquelle. |
+| REF-28 | Europäische Kommission, [Mitteilung zur Anwendbarkeit des Vorsorgeprinzips, KOM(2000) 1 endg.](https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:52000DC0001), 02.02.2000 | Offizieller indexierter Text und Zusammenfassung am 14.12.2026 herangezogen; direkter Abruf durch Zugriffsprüfung blockiert. Politischer Regelungskontext, keine universellen Rechtspflichten für SASD. |
+| REF-29 | NIST, [AI RMF 1.0, Framing Risk](https://airc.nist.gov/airmf-resources/airmf/1-sec-risk/), 2023, DOI 10.6028/NIST.AI.100-1 | Offizieller HTML-Auszug am 14.12.2026 eingesehen; Messbarkeit, Toleranz, Priorisierung und Lebenszyklus. Freiwilliger KI-Rahmen; Überarbeitung läuft, Volltext nicht ausgewertet. |
 
 ## Untersuchungsfortschritt (14.12.2026)
 
@@ -48,6 +51,8 @@ Status: vorläufige M2-Sichtung, 14.12.2026. Die folgenden Primärquellenseiten 
 - REF-19–REF-21: [Arbeitspapier 07](../foundations/intention-means-consequences.de.md), einschließlich erster gezielter historischer Primärtextlektüre in Übersetzung; breitere Primärliteratur bleibt offen.
 
 - REF-22–REF-26 und REF-06: [Arbeitspapier 08](../foundations/autonomy-and-manipulation.de.md). W3C §§2.2, 2.4–2.5 erneut geprüft; Detailanalyse des OECD-Berichts und rechtliche Anwendbarkeit offen.
+
+- REF-27–REF-29: [Arbeitspapier 09](../foundations/ethical-uncertainty.de.md). Direkter EU-Textabruf blockiert; vertiefte Untersuchung der Vorsorge und des vollständigen AI RMF offen.
 
 ## Erste Vergleichsfragen
 

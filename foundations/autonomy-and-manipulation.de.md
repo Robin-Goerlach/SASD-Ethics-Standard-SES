@@ -84,3 +84,7 @@ Kein Fall bewertet tatsächliche SASD-Produkte. Anwenderziele, betroffene Nichta
 ## 8. Vor der Entscheidung zu diskutieren
 
 Soll Selbstbestimmung eine grundlegende Selbstverpflichtung sein? Welche Manipulationspraktiken rechtfertigen ein enges Verbot unter B04, welche gehören zu Mindestpflichten der Gestaltung und welche bleiben kontextabhängig? Wie weit soll Portabilität über gesetzliche Rechte hinausreichen? Wo sind legitime Schutzbeschränkungen erforderlich? Menschliche Entscheidungen und Dissens in EDRs festhalten. Nächstes Thema: WP09, ethische Unsicherheit.
+
+## Vertiefung
+
+[Arbeitspapier 09](ethical-uncertainty.de.md) untersucht Unsicherheit, Vorsorge und verantwortungsvolles Handeln (SES-P46–P51).
